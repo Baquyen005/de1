@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudes Nest</title>
+
+  <!-- liên kết CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome để có icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 🔹 PHẦN ĐẦU TRANG -->
+  <header class="header">
+    <!-- logo -->
+    <div class="logo">
+      <img src="https://via.placeholder.com/50" alt="logo">
+      <div>
+        <h2>SUDES NEST</h2>
+        <p>Yến sào Khánh Hòa cao cấp</p>
+      </div>
+    </div>
+
+    <!-- thanh tìm kiếm ở giữa -->
+    <div class="search">
+      <input type="text" placeholder="Tìm sản phẩm...">
+      <button><i>🔍</i></button>
+    </div>
+
+    <!-- các biểu tượng góc phải -->
+    <div class="icons">
+      <i class="fa-solid fa-location-dot"></i>
+      <i class="fa-solid fa-heart"></i>
+      <i class="fa-solid fa-user"></i>
+      <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+  </header>
+
+  <!-- 🔹 THANH MENU -->
+  <nav class="menu">
+    <button id="btnDanhMuc">
+      <i class="fa-solid fa-table-cells-large"></i> DANH MỤC SẢN PHẨM <i class="fa-solid fa-angle-down"></i>
+    </button>
+     <a href="#">Trang chủ</a>
+    <a href="#">Giới thiệu</a>
+    <a href="#">Sản phẩm</a>
+    <a href="#">Tin tức</a>
+    <a href="#">Chính sách</a>
+    <a href="#">Liên hệ</a>
+    <span class="hotdeal">🔥 Hot deal</span>
+  </nav>
+
+  <!-- 🔹 DANH MỤC xổ xuống -->
+  <div id="danhmuc">
+    <ul>
+      <li><i class="fa-solid fa-dove"></i> Tổ yến <i class="fa-solid fa-angle-right"></i></li>
+      <li><i class="fa-solid fa-jar"></i> Yến chưng tươi <i class="fa-solid fa-angle-right"></i></li>
+      <li><i class="fa-solid fa-bottle-water"></i> Yến nước <i class="fa-solid fa-angle-right"></i></li>
+      <li><i class="fa-solid fa-seedling"></i> Đông trùng hạ thảo <i class="fa-solid fa-angle-right"></i></li>
+      <li><i class="fa-solid fa-gift"></i> Quà biếu cao cấp <i class="fa-solid fa-angle-right"></i></li>
+    </ul>
+  </div>
+  
+  <div class="kienthuc">
+    <a href="#"> Trang chủ > </a>
+    <a href="#"> Kiến thức  </a>
+  </div>
+   
+
+
+  <!-- 🔹 LƯỚI KIẾN THỨC / SẢN PHẨM -->
+  <section class="news">
+    <h3>Kiến thức - Tin tức mới nhất</h3>
+    <div class="news-grid">
+
+      <!-- 1 sản phẩm -->
+      <div class="news-item">
+        <img src="https://via.placeholder.com/250x150" alt="news1">
+        <h4>1 Tai Yến Chưng Bao Nhiêu Nước?</h4>
+        <p>Hướng dẫn chưng yến đúng cách, giữ trọn dưỡng chất.</p>
+        <span><i class="fa-regular fa-clock"></i> 05/01/2024</span>
+      </div>
+
+      <div class="news-item">
+        <img src="https://via.placeholder.com/250x150" alt="news2">
+        <h4>Yến Nên Ăn Nóng Hay Lạnh?</h4>
+        <p>Giải đáp nên ăn yến thế nào để đạt hiệu quả cao nhất.</p>
+        <span><i class="fa-regular fa-clock"></i> 05/01/2024</span>
+      </div>
+
+      <div class="news-item">
+        <img src="https://via.placeholder.com/250x150" alt="news3">
+        <h4>Giá Tổ Yến Vụn Bao Nhiêu Lạng?</h4>
+        <p>Các loại yến vụn, giá và cách lựa chọn phù hợp.</p>
+        <span><i class="fa-regular fa-clock"></i> 05/01/2024</span>
+      </div>
+
+      <div class="news-item">
+        <img src="https://via.placeholder.com/250x150" alt="news4">
+        <h4>Tác Dụng Của Yến Sào Với Nam Giới</h4>
+        <p>Yến giúp tăng sức khỏe, cải thiện trí nhớ cho phái mạnh.</p>
+        <span><i class="fa-regular fa-clock"></i> 01/01/2024</span>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

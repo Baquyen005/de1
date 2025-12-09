@@ -1,0 +1,161 @@
+/* Đặt font chữ, nền trang */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f6efe2; /* màu nền nhẹ */
+}
+
+/* ---------------- HEADER ---------------- */
+.header {
+  display: flex; /* cho các phần nằm trên 1 hàng */
+  justify-content: space-between; /* cách đều trái - phải */
+  align-items: center; /* căn giữa theo chiều dọc */
+  background: #0b5b33; /* màu xanh đậm */
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* khoảng cách giữa logo và chữ */
+}
+
+.search {
+  flex: 1; /* chiếm khoảng giữa */
+  display: flex;
+  justify-content: center; /* căn giữa thanh tìm kiếm */
+}
+
+.search input {
+  width: 250px;
+  padding: 6px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.search button {
+  border: none;
+  background: #f7c46c; /* nút tìm kiếm màu vàng */
+  padding: 6px 10px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.icons i {
+  margin-left: 12px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ---------------- MENU ---------------- */
+.menu {
+  background: #0d683a; /* xanh đậm hơn */
+  color: #fff;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu a, .menu button {
+  color: #fff;
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* ---------------- DANH MỤC xổ xuống ---------------- */
+#danhmuc {
+  width: 270px;
+  background: #fff;
+  border: 1px solid #ddd;
+  margin: 10px;
+  overflow: hidden;
+  max-height: 0; /* mặc định ẩn */
+  transition: max-height 0.4s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#danhmuc.show {
+  max-height: 500px; /* khi click sẽ hiện */
+}
+
+#danhmuc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#danhmuc li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+#danhmuc li:hover {
+  background: #f3f8f5; /* hiệu ứng hover */
+}
+.kienthuc a{
+    text-decoration : none
+}
+/* ---------------- LƯỚI SẢN PHẨM / KIẾN THỨC ---------------- */
+.news {
+  background: #f6efe2;
+  padding: 30px 20px;
+}
+
+.news h3 {
+  text-align: center;
+  color: #0b5b33;
+  margin-bottom: 20px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.news-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+  transition: transform .3s;
+}
+
+.news-item:hover {
+  transform: scale(1.02); /* phóng to nhẹ khi di chuột */
+}
+
+.news-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.news-item h4 {
+  margin: 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+.news-item p {
+  font-size: 13px;
+  color: #555;
+  margin: 0 10px 8px;
+}
+
+.news-item span {
+  display: block;
+  padding: 0 10px 10px;
+  color: #777;
+  font-size: 13px;
+}
